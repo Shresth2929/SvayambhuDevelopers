@@ -1,0 +1,184 @@
+/* ================================================= */
+/* 🔒 SCOPE: ONLY REVIEWS PAGE                       */
+/* ================================================= */
+
+.reviews-page {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ============================= */
+/* REVIEWS SECTION               */
+/* ============================= */
+
+.reviews-page .reviews {
+  position: relative;            /* 🔥 IMPORTANT */
+  padding: 80px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+/* Heading */
+.reviews-page .reviews h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.reviews-page .subtitle {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+/* ============================= */
+/* SLIDER WRAPPER                */
+/* ============================= */
+
+.reviews-page .reviews-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+.reviews-page .reviews-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 0;
+}
+
+.reviews-page .reviews-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================= */
+/* REVIEW CARD                   */
+/* ============================= */
+
+.reviews-page .review-card {
+  min-width: 280px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.reviews-page .review-card:hover {
+  transform: translateY(-6px);
+}
+
+.reviews-page .review-card h4 {
+  margin: 12px 0 8px;
+  font-size: 16px;
+  color: #111827;
+}
+
+.reviews-page .review-card p {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* ============================= */
+/* STARS                         */
+/* ============================= */
+
+.reviews-page .stars {
+  display: flex;
+  gap: 4px;
+}
+
+.reviews-page .stars img {
+  width: 16px;
+  height: 16px;
+}
+
+/* ================================================= */
+/* 🔥 ARROWS OVERLAY (NO FIXED)                      */
+/* ================================================= */
+
+.reviews-page .reviews-arrows {
+  position: absolute;
+  top: 60%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;          
+  z-index: 20;
+}
+
+.mobile-swipe-hint {
+  display: none;
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .mobile-swipe-hint {
+    display: block;
+  }
+}
+
+
+
+/* Arrow buttons */
+.reviews-page .reviews-arrow-btn {
+  background: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  pointer-events: auto;         
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reviews-page .reviews-arrow-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3);
+}
+
+.reviews-page .reviews-arrow-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Left & Right spacing from screen */
+.reviews-page .reviews-arrow-btn.left {
+  margin-left: 20px;
+}
+
+.reviews-page .reviews-arrow-btn.right {
+  margin-right: 20px;
+}
+
+/* ============================= */
+/* 📱 MOBILE                     */
+/* ============================= */
+
+@media (max-width: 768px) {
+  .reviews-page .reviews {
+    padding: 60px 16px;
+  }
+
+  .reviews-page .reviews h2 {
+    font-size: 26px;
+  }
+
+  .reviews-page .subtitle {
+    font-size: 14px;
+  }
+
+  /* Hide arrows on mobile */
+  .reviews-page .reviews-arrows {
+    display: none;
+  }
+}
